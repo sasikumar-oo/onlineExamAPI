@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineExamApi", "OnlineExamApi\OnlineExamApi.csproj", "{24FA7E24-8FFE-4AB6-A52D-D03C941B020B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineExamDAL", "OnlineExamDAL\OnlineExamDAL.csproj", "{7BA96B2F-C02A-4E48-B748-58FBB8AEB00A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{24FA7E24-8FFE-4AB6-A52D-D03C941B020B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24FA7E24-8FFE-4AB6-A52D-D03C941B020B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24FA7E24-8FFE-4AB6-A52D-D03C941B020B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24FA7E24-8FFE-4AB6-A52D-D03C941B020B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BA96B2F-C02A-4E48-B748-58FBB8AEB00A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BA96B2F-C02A-4E48-B748-58FBB8AEB00A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BA96B2F-C02A-4E48-B748-58FBB8AEB00A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BA96B2F-C02A-4E48-B748-58FBB8AEB00A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B69B62C5-D5EB-4BDE-906E-33E6C0D469D9}
+	EndGlobalSection
+EndGlobal
